@@ -1,0 +1,5 @@
+{
+  "name": "NGO Impact Tracker",
+  "description": "A comprehensive platform for NGOs to track and report their impact, featuring bulk CSV uploads with asynchronous processing simulation and an interactive admin dashboard.",
+  "requestFramePermissions": []
+}
